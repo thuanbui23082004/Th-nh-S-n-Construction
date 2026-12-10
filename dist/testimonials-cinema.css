@@ -1,0 +1,45 @@
+.testimonials-cinema{display:none}
+.testimonial-title-mask{display:block}
+.testimonial-title-mask>span{display:block}
+@media(max-width:700px){
+ .testimonials.cinema-mobile-ready{padding:48px 22px 25px;background:#fff;border:0;border-radius:3px;color:var(--navy);overflow:hidden}
+ .cinema-mobile-ready .testimonials-heading{display:block;margin:0 0 25px}
+ .cinema-mobile-ready .testimonials-label{display:flex;align-items:center;gap:11px;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.025em;margin:0 0 21px;text-transform:none}
+ .cinema-mobile-ready .testimonials-label::before{display:none}
+ .cinema-mobile-ready .testimonials-label>span{display:block;width:25px;height:2px;background:var(--accent);transform-origin:left}
+ .cinema-mobile-ready .testimonials-heading h2{font-size:clamp(28px,7.5vw,36px);font-weight:600;letter-spacing:-.045em;line-height:1.32;color:var(--navy)}
+ .cinema-mobile-ready .testimonial-title-mask{overflow:hidden;overflow:clip;padding-bottom:.12em;margin-bottom:-.02em}
+ .cinema-mobile-ready .carousel-controls,.cinema-mobile-ready>.reviews,.cinema-mobile-ready>.review-navigation{display:none}
+ .testimonials-cinema{display:block;position:relative;isolation:isolate}
+ .cinema-stage{display:grid;position:relative;touch-action:pan-y pinch-zoom;outline-offset:4px;cursor:grab}
+ .cinema-stage:active{cursor:grabbing}
+ .cinema-slide{grid-area:1/1;position:relative;min-width:0;align-self:start;opacity:0;visibility:hidden;padding-top:57px;pointer-events:none}
+ .cinema-slide.is-current{opacity:1;visibility:visible;pointer-events:auto}
+ .cinema-mark{position:absolute;top:0;left:-3px;color:var(--accent);font-family:Georgia,serif;font-size:88px;line-height:1;letter-spacing:-.09em;height:57px;font-weight:400;user-select:none}
+ .cinema-watermark{position:absolute;right:0;top:-10px;line-height:1;font-size:106px;font-weight:500;letter-spacing:-.065em;color:var(--navy);opacity:.065;user-select:none;font-variant-numeric:tabular-nums}
+ .cinema-quote{position:relative;z-index:1;margin:0;font-family:var(--font-brand);font-size:clamp(19px,5.25vw,23px);line-height:1.65;letter-spacing:-.025em;font-weight:500;color:var(--navy);overflow-wrap:break-word}
+ .cinema-author{display:flex;align-items:center;gap:12px;margin-top:23px;padding-bottom:8px}
+ .cinema-portrait{width:40px;height:40px;flex:0 0 40px;border-radius:50%;overflow:hidden;position:relative;background:var(--surface)}
+ .cinema-portrait img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+ .cinema-author-name{font-size:13px;line-height:1.65;font-weight:600;letter-spacing:-.01em}
+ .cinema-author-detail{font-size:11px;line-height:1.7;color:var(--muted);margin:1px 0 0}
+ .cinema-controls{display:flex;align-items:center;gap:17px;border-top:1px solid var(--line);padding-top:14px;margin-top:23px;min-height:58px}
+ .cinema-next{display:flex;align-items:center;gap:5px;min-width:80px;min-height:44px;padding:0;background:none;color:var(--navy);font-size:12px;font-variant-numeric:tabular-nums}
+ .cinema-counter-window{display:inline-block;position:relative;width:23px;height:21px;overflow:hidden;font-size:16px;font-weight:600;line-height:21px}
+ .cinema-counter-window>span{position:absolute;inset:0;display:block}
+ .cinema-counter-incoming{visibility:hidden}
+ .cinema-total{color:var(--muted)}
+ .cinema-next svg{width:15px;height:15px;margin-left:3px;transition:transform 250ms var(--ease)}
+ .cinema-next:hover svg{transform:translateX(3px)}
+ .cinema-progress{flex:1;height:2px;background:var(--line);overflow:hidden}
+ .cinema-progress-fill{display:block;height:100%;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left center}
+ .cinema-playback{background:var(--navy);color:white;display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:50%;padding:12px;transition:background 250ms}
+ .cinema-playback svg{width:18px;height:18px;stroke-width:1.7}
+ .cinema-playback .play-icon{display:none}
+ .cinema-playback.is-paused .pause-icon{display:none}
+ .cinema-playback.is-paused .play-icon{display:block}
+ .cinema-playback:disabled{opacity:.45;cursor:default}
+ .cinema-hint{font-size:10px;line-height:1.7;color:var(--muted);margin:8px 0 0;text-align:center}
+ .cinema-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){.cinema-next svg,.cinema-playback{transition:none}}

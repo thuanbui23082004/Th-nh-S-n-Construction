@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 94" role="img" aria-label="Construct">
+  <ellipse cx="70" cy="47" rx="70" ry="47" fill="#fff"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M65 24a20 20 0 1 0 0 27" stroke="#c89d29" stroke-width="8"/>
+    <path d="M62 22a20 20 0 1 0 0 27" stroke="#123853" stroke-width="5"/>
+    <path d="M59 54V27l13-7v34M72 54V14l13 7v33M85 54V31l14 6v17" fill="#eff3f4" stroke="#133b55" stroke-width="2"/>
+    <path d="M64 30v19m4-22v24m10-30v29m4-27v28m9-14v16m5-14v14" stroke="#be9625" stroke-width="2"/>
+    <path d="M48 57 75 44l32 15M88 22l17 8M96 26v17" stroke="#143e59" stroke-width="2"/>
+  </g>
+  <text x="70" y="72" font-family="Arial,sans-serif" font-weight="800" font-size="15" text-anchor="middle" fill="#123853">CONSTRUCT</text>
+  <path d="M31 77h78" stroke="#c89d29" stroke-width="1"/>
+  <text x="70" y="83" font-family="Arial,sans-serif" font-weight="600" font-size="4.7" letter-spacing=".7" text-anchor="middle" fill="#4a5a63">BUILDING A BETTER TOMORROW</text>
+</svg>
