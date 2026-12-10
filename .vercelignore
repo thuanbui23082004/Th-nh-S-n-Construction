@@ -1,0 +1,7 @@
+.git/
+.agents/
+.codex/
+.tmp/
+.vercel/
+node_modules/
+dist/

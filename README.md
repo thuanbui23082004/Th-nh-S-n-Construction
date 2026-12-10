@@ -10,6 +10,14 @@ npm run dev
 
 Mở http://127.0.0.1:5173. `npm run build` tạo bản tĩnh trong `dist/` để đưa lên hosting.
 
+## Triển khai Vercel
+
+Repo có `vercel.json` để chọn Framework Preset **Other** (`framework: null`), Build Command **`npm run build`** và Output Directory **`dist`**. Root Directory là thư mục chứa `package.json` và `vercel.json` (để trống nếu repo này nằm ngay ở gốc).
+
+Đây là website tĩnh. `app.js` chỉ chạy qua `<script type="module">` trong trình duyệt; `server.mjs` chỉ phục vụ xem trước ở máy phát triển. Không cấu hình hai file này thành Node/Express entrypoint hay rewrite toàn bộ đường dẫn vào function. Cấu hình đó sẽ chạy mã DOM trên server và gây lỗi `ReferenceError: document is not defined` tại `mountPhotos`.
+
+Sau khi đưa bản sửa lên GitHub, triển khai commit mới trên Vercel. Nếu dashboard còn hiện Node/Express, kiểm tra Framework Preset là **Other**, Output Directory là **dist**, rồi redeploy. Không dùng lại deployment cũ vì nó vẫn chứa function bị lỗi. `.vercelignore` loại các thư mục công cụ, file tạm và bản build cũ khỏi nguồn upload; build mới tạo lại `dist`.
+
 ## Thiết kế và hình ảnh
 
 - Bố cục: hero, giới thiệu, dịch vụ mở rộng, lợi thế, dự án, quy trình, đánh giá, liên hệ/footer.
