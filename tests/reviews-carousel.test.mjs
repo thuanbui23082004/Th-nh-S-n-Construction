@@ -7,7 +7,7 @@ function setup() {
   let sequence = 0, advances = 0, running;
   const controller = createAutoplay({
     advance: () => advances++,
-    setTimer: (fn, delay) => {assert.equal(delay, 5500); timers.set(++sequence, fn); return sequence;},
+    setTimer: (fn, delay) => {assert.equal(delay, 5000); timers.set(++sequence, fn); return sequence;},
     clearTimer: id => timers.delete(id),
     onState: value => running = value
   });

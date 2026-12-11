@@ -9,10 +9,10 @@ function fixture() {
   const timeline=()=>({playing:false,kills:0,play(){this.playing=true;},pause(){this.playing=false;},kill(){this.kills++;this.playing=false;}});
   return {playback,timeline,isRunning:()=>running};
 }
-test('reading time follows content length within 8–10 seconds',()=>{
-  assert.equal(testimonialDuration('Một công trình, một niềm tin.'),8000);
-  assert.ok(testimonialDuration('từ '.repeat(30))>testimonialDuration('từ '.repeat(10)));
-  assert.equal(testimonialDuration('từ '.repeat(200)),10000);
+test('testimonials advance every five seconds regardless of quote length',()=>{
+  assert.equal(testimonialDuration('Một công trình, một niềm tin.'),5000);
+  assert.equal(testimonialDuration('từ '.repeat(30)),5000);
+  assert.equal(testimonialDuration('từ '.repeat(200)),5000);
 });
 test('forward and backward navigation loop through all quotes without a cloned reset',()=>{
   assert.deepEqual(Array.from({length:7},(_,i)=>testimonialIndex(i,3)),[0,1,2,0,1,2,0]);

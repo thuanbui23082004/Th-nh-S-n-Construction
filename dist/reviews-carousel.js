@@ -1,4 +1,4 @@
-export function createAutoplay({advance, delay = 5500, setTimer = setTimeout, clearTimer = clearTimeout, onState = () => {}}) {
+export function createAutoplay({advance, delay = 5000, setTimer = setTimeout, clearTimer = clearTimeout, onState = () => {}}) {
   const reasons = new Set();
   let timer;
   let destroyed = false;
@@ -42,7 +42,7 @@ export function initReviewsCarousel(root = document, runtime = window) {
   let userPaused = false;
   let moving = false;
   let settleTimer;
-  const delay = 4500;
+  const delay = 5000;
 
   const clones = cards.map(card => {
     const clone = card.cloneNode(true);

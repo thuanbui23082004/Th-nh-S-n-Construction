@@ -1,6 +1,5 @@
-export function testimonialDuration(text) {
-  const words=text.trim().split(/\s+/).filter(Boolean).length;
-  return Math.min(10000,Math.max(8000,6500+words*80));
+export function testimonialDuration() {
+  return 5000;
 }
 export function testimonialIndex(index,count) {return ((index%count)+count)%count;}
 export function testimonialSwipe(dx,dy) {return Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy)*1.4?(dx<0?1:-1):0;}
