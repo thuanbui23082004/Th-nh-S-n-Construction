@@ -13,7 +13,7 @@
 .journey-progress-fill{position:absolute;inset:0;display:block;background:var(--accent);transform:scaleX(.25);transform-origin:left center;transition:transform 600ms var(--ease)}
 .process-journey{display:flex;gap:24px;list-style:none;padding:0;margin:0;height:550px}
 .journey-step{flex:1 1 0;min-width:0;display:grid;grid-template-rows:111px 86px minmax(0,1fr);background:transparent;padding:0 0 0 14px;position:relative;transition:flex-grow 650ms var(--ease),background-color 300ms,border-color 300ms;border-left:1px solid #ffffff12}
-.journey-step.is-active{flex-grow:2.35;background:#ffffff03;border-left-color:#f57c0060}
+.journey-step.is-active{flex-grow:2.35;background:#ffffff03;border-left-color:var(--accent)}
 .journey-step h3{padding:0;margin:0;min-width:0}
 .journey-trigger{height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:13px;min-width:0;width:100%;padding:0;background:none;color:white;text-align:left}
 .journey-number{display:block;font-size:clamp(41px,4vw,62px);line-height:1;font-weight:400;letter-spacing:-.055em;color:#657f99;font-variant-numeric:tabular-nums;transition:color .25s}
@@ -25,7 +25,7 @@
 .journey-step.is-active .journey-description{opacity:1;transform:none;transition-delay:150ms}
 .journey-photo{display:block;position:relative;min-height:0;min-width:0;height:100%;width:100%;overflow:hidden;border-radius:3px;background:#1c3853;opacity:.65;transition:opacity 450ms;isolation:isolate;contain:paint}
 .journey-step.is-active .journey-photo{opacity:1}
-.journey-photo .asset-image{object-position:center;filter:saturate(.78) contrast(1.035);transform-origin:center}
+.journey-photo .asset-image{object-position:center;filter:none;transform-origin:center}
 .journey-photo[data-photo="247 4222 344 242"] .asset-image{object-position:47% center}
 .journey-photo[data-photo="627 4222 160 242"] .asset-image{object-position:64% center}
 @media(hover:hover){.journey-trigger:hover .journey-title{transform:translateX(4px);color:#fff}.journey-trigger:hover .journey-number{color:var(--accent)}}

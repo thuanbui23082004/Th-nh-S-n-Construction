@@ -2,7 +2,7 @@
 .testimonial-title-mask{display:block}
 .testimonial-title-mask>span{display:block}
 @media(max-width:700px){
- .testimonials.cinema-mobile-ready{padding:48px 22px 25px;background:#fff;border:0;border-radius:3px;color:var(--navy);overflow:hidden}
+ .testimonials.cinema-mobile-ready{padding:72px 22px 64px;background:#fff;border:0;border-radius:3px;color:var(--navy);overflow:hidden}
  .cinema-mobile-ready .testimonials-heading{display:block;margin:0 0 25px}
  .cinema-mobile-ready .testimonials-label{display:flex;align-items:center;gap:11px;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.025em;margin:0 0 21px;text-transform:none}
  .cinema-mobile-ready .testimonials-label::before{display:none}
