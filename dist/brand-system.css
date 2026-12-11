@@ -7,6 +7,9 @@
   --font-brand:'Be Vietnam Pro',Arial,sans-serif;
 }
 body{font-family:var(--font-brand);color:var(--ink);letter-spacing:0}
+/* Vector arrows retain their shape and stroke on iOS and Android. */
+.service-arrow svg,.project-arrow svg,.hero-controls button>svg,.carousel-controls button[data-review]>svg,.scroll-seal b>svg{display:block;flex-shrink:0;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.footer-contact span>svg,.project-consult span>svg{display:inline-block;width:18px;height:18px;vertical-align:middle}
 /* Shade the copy, leave the architecture and sky clear on the image side. */
 .hero{background:var(--navy);color:var(--on-dark)}
 .hero-shade{background:linear-gradient(90deg,#081c30fa 0%,#081c30eb 29%,#081c3094 51%,#081c3000 79%),linear-gradient(0deg,#081c30ed 0%,#081c3059 20%,#081c3000 48%)}
